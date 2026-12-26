@@ -1,0 +1,20 @@
+# Omegle4U Robots.txt
+# https://www.omegle4u.com/robots.txt
+
+User-agent: *
+Allow: /
+Allow: /omegle-alternative
+Allow: /random-video-chat
+Allow: /talk-to-strangers
+Allow: /free-video-call-online
+Allow: /blog
+Allow: /rules
+Allow: /terms
+Allow: /privacy
+
+Disallow: /socket.io/
+Disallow: /js/
+Disallow: /css/
+
+# Sitemap
+Sitemap: https://www.omegle4u.com/sitemap.xml
